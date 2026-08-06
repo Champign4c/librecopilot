@@ -112,6 +112,20 @@ try {
         try { $fileStream.CopyTo($entryStream) }
         finally { $fileStream.Dispose(); $entryStream.Dispose() }
     }
+
+    # La licence voyage avec le paquet : un .oxt se redistribue seul,
+    # détaché du dépôt.
+    $licensePath = Join-Path $root "LICENSE"
+    if (Test-Path $licensePath) {
+        $entry = $archive.CreateEntry(
+            "LICENSE", [System.IO.Compression.CompressionLevel]::Optimal)
+        $entryStream = $entry.Open()
+        $fileStream = [System.IO.File]::OpenRead($licensePath)
+        try { $fileStream.CopyTo($entryStream) }
+        finally { $fileStream.Dispose(); $entryStream.Dispose() }
+    } else {
+        Write-Output "AVERTISSEMENT : LICENSE introuvable, paquet sans licence."
+    }
 }
 finally {
     $archive.Dispose()
