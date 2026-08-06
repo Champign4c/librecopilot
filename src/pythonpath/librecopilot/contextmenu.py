@@ -68,7 +68,7 @@ def menu_tree():
     items.append((actions.get("explain").label, command("explain"), None))
     items.append((tr("act_custom"), command("prompt"), None))
     items.append((SEPARATOR, None, None))
-    items.append(("%s ▸" % tr("copilot"), command("panel"), None))
+    items.append((tr("open_panel"), command("panel"), None))
     items.append((tr("settings") + "…", command("settings"), None))
     return items
 

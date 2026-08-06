@@ -10,11 +10,15 @@ sortant, aucune clé d'API, aucune donnée qui quitte la machine.
 *(Interface disponible en français et en anglais / UI available in French
 and English — see [English summary](#english-summary) below.)*
 
+![Le volet LibreCopilot dans Writer](docs/volet.png)
+
 ---
 
 ## Ce que ça fait
 
-Sélectionnez du texte, puis clic droit → **LibreCopilot** :
+Clic droit sur une sélection :
+
+![Le sous-menu LibreCopilot au clic droit](docs/menu-contextuel.png)
 
 | Action | Résultat dans le document |
 |---|---|

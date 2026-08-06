@@ -58,6 +58,7 @@ class LibreCopilotPanel(unohelper.Base, XUIElement, XToolPanel, XSidebarPanel,
         config.load(ctx)
 
         self.session = None
+        self.server_label = ""
         self.last_raw = ""
         self.last_action = None
         self.buffer = []
@@ -235,8 +236,18 @@ class LibreCopilotPanel(unohelper.Base, XUIElement, XToolPanel, XSidebarPanel,
             text = "● %s — %s" % (strings.t("connected"), _short(name))
         else:
             text = "○ %s" % strings.t("disconnected")
+        self.server_label = text
         dispatcher = mainthread.get(self.ctx)
         dispatcher.post(lambda: uihelper.set_label(self.status, text))
+
+    def _restore_status(self):
+        """Réaffiche l'état du serveur une fois la génération terminée.
+
+        Laisser « Terminé » masquerait en permanence le modèle utilisé,
+        alors que le résultat est déjà visible dans sa propre zone.
+        """
+        uihelper.set_label(self.status, self.server_label
+                           or strings.t("checking"))
 
     # ------------------------------------------------------------------
     # Actions
@@ -446,6 +457,7 @@ class PanelCallbacks(runner.Callbacks):
     def on_done(self, action, raw_text, applied):
         self.panel.set_busy(False)
         self.panel.finished(action, raw_text, applied)
+        self.panel._restore_status()
 
     def on_error(self, message):
         self.panel.set_busy(False)
