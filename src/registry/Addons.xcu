@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<oor:component-data xmlns:oor="http://openoffice.org/2001/registry"
+                    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+                    oor:name="Addons"
+                    oor:package="org.openoffice.Office">
+  <node oor:name="AddonUI">
+
+    <!-- ================= Menu principal ================= -->
+    <node oor:name="OfficeMenuBar">
+      <node oor:name="org.librecopilot" oor:op="replace">
+        <prop oor:name="Title" oor:type="xs:string">
+          <value xml:lang="fr">LibreCopilot</value>
+          <value xml:lang="en-US">LibreCopilot</value>
+        </prop>
+        <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+        <prop oor:name="Context" oor:type="xs:string">
+          <value>com.sun.star.text.TextDocument,com.sun.star.text.WebDocument,com.sun.star.text.GlobalDocument</value>
+        </prop>
+        <node oor:name="Submenu">
+
+          <node oor:name="m01" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>org.librecopilot:panel</value>
+            </prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="fr">Ouvrir le volet LibreCopilot</value>
+              <value xml:lang="en-US">Open the LibreCopilot panel</value>
+            </prop>
+            <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+          </node>
+
+          <node oor:name="m02" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>private:separator</value>
+            </prop>
+          </node>
+
+          <node oor:name="m03" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>org.librecopilot:rewrite</value>
+            </prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="fr">Reformuler la sélection</value>
+              <value xml:lang="en-US">Rewrite selection</value>
+            </prop>
+            <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+          </node>
+
+          <node oor:name="m04" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>org.librecopilot:fix</value>
+            </prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="fr">Corriger la sélection</value>
+              <value xml:lang="en-US">Proofread selection</value>
+            </prop>
+            <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+          </node>
+
+          <node oor:name="m05" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>org.librecopilot:summarize</value>
+            </prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="fr">Résumer la sélection</value>
+              <value xml:lang="en-US">Summarize selection</value>
+            </prop>
+            <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+          </node>
+
+          <node oor:name="m06" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>org.librecopilot:translate</value>
+            </prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="fr">Traduire la sélection</value>
+              <value xml:lang="en-US">Translate selection</value>
+            </prop>
+            <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+          </node>
+
+          <node oor:name="m07" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>private:separator</value>
+            </prop>
+          </node>
+
+          <node oor:name="m08" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>org.librecopilot:to_table</value>
+            </prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="fr">Transformer en tableau</value>
+              <value xml:lang="en-US">Convert to table</value>
+            </prop>
+            <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+          </node>
+
+          <node oor:name="m09" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>org.librecopilot:to_list</value>
+            </prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="fr">Transformer en liste</value>
+              <value xml:lang="en-US">Convert to list</value>
+            </prop>
+            <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+          </node>
+
+          <node oor:name="m10" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>org.librecopilot:format</value>
+            </prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="fr">Structurer et mettre en forme</value>
+              <value xml:lang="en-US">Restructure and format</value>
+            </prop>
+            <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+          </node>
+
+          <node oor:name="m11" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>private:separator</value>
+            </prop>
+          </node>
+
+          <node oor:name="m12" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>org.librecopilot:prompt</value>
+            </prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="fr">Instruction libre…</value>
+              <value xml:lang="en-US">Custom instruction…</value>
+            </prop>
+            <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+          </node>
+
+          <node oor:name="m13" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>org.librecopilot:settings</value>
+            </prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="fr">Réglages du serveur IA…</value>
+              <value xml:lang="en-US">AI server settings…</value>
+            </prop>
+            <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+          </node>
+
+        </node>
+      </node>
+    </node>
+
+    <!-- ================= Barre d'outils ================= -->
+    <node oor:name="OfficeToolBar">
+      <node oor:name="org.librecopilot.toolbar" oor:op="replace">
+
+        <node oor:name="t01" oor:op="replace">
+          <prop oor:name="URL" oor:type="xs:string">
+            <value>org.librecopilot:panel</value>
+          </prop>
+          <prop oor:name="Title" oor:type="xs:string">
+            <value xml:lang="fr">LibreCopilot</value>
+            <value xml:lang="en-US">LibreCopilot</value>
+          </prop>
+          <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+          <prop oor:name="Context" oor:type="xs:string">
+            <value>com.sun.star.text.TextDocument</value>
+          </prop>
+        </node>
+
+        <node oor:name="t02" oor:op="replace">
+          <prop oor:name="URL" oor:type="xs:string">
+            <value>org.librecopilot:rewrite</value>
+          </prop>
+          <prop oor:name="Title" oor:type="xs:string">
+            <value xml:lang="fr">Reformuler</value>
+            <value xml:lang="en-US">Rewrite</value>
+          </prop>
+          <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+          <prop oor:name="Context" oor:type="xs:string">
+            <value>com.sun.star.text.TextDocument</value>
+          </prop>
+        </node>
+
+        <node oor:name="t03" oor:op="replace">
+          <prop oor:name="URL" oor:type="xs:string">
+            <value>org.librecopilot:fix</value>
+          </prop>
+          <prop oor:name="Title" oor:type="xs:string">
+            <value xml:lang="fr">Corriger</value>
+            <value xml:lang="en-US">Proofread</value>
+          </prop>
+          <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+          <prop oor:name="Context" oor:type="xs:string">
+            <value>com.sun.star.text.TextDocument</value>
+          </prop>
+        </node>
+
+      </node>
+    </node>
+
+    <!-- ================= Icônes ================= -->
+    <node oor:name="Images">
+      <node oor:name="org.librecopilot.img.panel" oor:op="replace">
+        <prop oor:name="URL" oor:type="xs:string">
+          <value>org.librecopilot:panel</value>
+        </prop>
+        <node oor:name="UserDefinedImages">
+          <prop oor:name="ImageSmallURL" oor:type="xs:string">
+            <value>%origin%/icons/copilot_16.png</value>
+          </prop>
+          <prop oor:name="ImageBigURL" oor:type="xs:string">
+            <value>%origin%/icons/copilot_26.png</value>
+          </prop>
+        </node>
+      </node>
+      <node oor:name="org.librecopilot.img.rewrite" oor:op="replace">
+        <prop oor:name="URL" oor:type="xs:string">
+          <value>org.librecopilot:rewrite</value>
+        </prop>
+        <node oor:name="UserDefinedImages">
+          <prop oor:name="ImageSmallURL" oor:type="xs:string">
+            <value>%origin%/icons/rewrite_16.png</value>
+          </prop>
+          <prop oor:name="ImageBigURL" oor:type="xs:string">
+            <value>%origin%/icons/rewrite_26.png</value>
+          </prop>
+        </node>
+      </node>
+      <node oor:name="org.librecopilot.img.fix" oor:op="replace">
+        <prop oor:name="URL" oor:type="xs:string">
+          <value>org.librecopilot:fix</value>
+        </prop>
+        <node oor:name="UserDefinedImages">
+          <prop oor:name="ImageSmallURL" oor:type="xs:string">
+            <value>%origin%/icons/fix_16.png</value>
+          </prop>
+          <prop oor:name="ImageBigURL" oor:type="xs:string">
+            <value>%origin%/icons/fix_26.png</value>
+          </prop>
+        </node>
+      </node>
+    </node>
+
+  </node>
+</oor:component-data>

@@ -1,0 +1,18 @@
+# Paquet construit
+build/
+
+# Python
+__pycache__/
+*.pyc
+
+# LibreOffice
+.~lock.*#
+*.oxt
+
+# Outils locaux (peuvent contenir des chemins personnels)
+.claude/settings.local.json
+
+# Système
+Thumbs.db
+desktop.ini
+.DS_Store

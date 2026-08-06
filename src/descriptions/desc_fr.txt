@@ -1,0 +1,9 @@
+LibreCopilot ajoute un assistant d'édition par IA directement dans LibreOffice Writer : un volet latéral dépliable à droite et un sous-menu « LibreCopilot » au clic droit.
+
+Toute l'inférence se fait en local, sur votre propre serveur llama.cpp (llama-server). Aucune donnée ne quitte votre machine.
+
+Fonctions : reformuler, corriger, résumer, raccourcir, développer, traduire, changer le ton, transformer une sélection en tableau Writer, en liste à puces, restructurer et mettre en forme (titres, listes, tableaux, marges, orientation, colonnes), poursuivre la rédaction, expliquer, instruction libre.
+
+Chaque transformation s'annule en une seule fois avec Ctrl+Z.
+
+Logiciel libre sous licence MPL-2.0.

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<office:document xmlns:office="urn:oasis:names:tc:opendocument:xmlns:office:1.0"
+                 xmlns:text="urn:oasis:names:tc:opendocument:xmlns:text:1.0"
+                 xmlns:style="urn:oasis:names:tc:opendocument:xmlns:style:1.0"
+                 xmlns:fo="urn:oasis:names:tc:opendocument:xmlns:xsl-fo-compatible:1.0"
+                 office:version="1.3"
+                 office:mimetype="application/vnd.oasis.opendocument.text">
+  <office:body>
+    <office:text>
+      <text:p>Document de démonstration du Copilot</text:p>
+      <text:p/>
+      <text:p>Le comité s'est réuni le 12 mars. Trois offres ont été examinées : Alpha propose 12 400 euros pour un délai de six semaines, Beta demande 9 800 euros mais annonce dix semaines, et Gamma facture 15 200 euros avec une livraison en quatre semaines. Alpha inclut la maintenance la première année, Beta la facture 1 200 euros par an, Gamma l'offre pendant deux ans.</text:p>
+      <text:p/>
+      <text:p>ya bcp de fote dans cette phrase qui est pas tres bien ecrite et qui devré etre corrigé par lassistant pour verifié que sa marche.</text:p>
+    </office:text>
+  </office:body>
+</office:document>

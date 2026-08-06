@@ -1,0 +1,9 @@
+LibreCopilot brings AI-assisted editing straight into LibreOffice Writer: a collapsible sidebar deck on the right and a "LibreCopilot" submenu on right-click.
+
+All inference runs locally against your own llama.cpp server (llama-server). No data leaves your machine.
+
+Features: rewrite, proofread, summarize, shorten, expand, translate, change tone, turn a selection into a real Writer table or bullet list, restructure and format (headings, lists, tables, margins, orientation, columns), continue writing, explain, custom instruction.
+
+Every transformation is a single undo step (Ctrl+Z).
+
+Free software under the MPL-2.0 licence.
